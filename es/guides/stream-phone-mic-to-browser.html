@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,59 +80,18 @@
   "description": "Convierte un móvil Android en un micrófono en directo que cualquier navegador en el mismo Wi-Fi puede reproducir — sin app para los oyentes, sin cables. Transmite el micrófono de tu móvil a un ordenador o navegador con RemoteMic.",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/es/guides/stream-phone-mic-to-browser.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "es",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Tengo que instalar algo en el ordenador?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. El dispositivo que escucha solo abre una dirección web en cualquier navegador moderno — Chrome, Safari, Edge o Firefox. Solo el móvil necesita RemoteMic."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo abro la transmisión?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "RemoteMic muestra un enlace y un código QR. Escribe el enlace en un navegador en el mismo Wi-Fi, o escanea el código QR, y empieza la reproducción."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Pueden escuchar varios ordenadores y móviles a la vez?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí. Comparte el mismo enlace; cada navegador de la red puede reproducir la transmisión al mismo tiempo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuánto retardo hay?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Normalmente bastante menos de un segundo en una red local — perfecto para narración, monitorización y ayuda auditiva."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Necesita internet?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Funciona en cualquier Wi-Fi local y puede crear su propio punto de acceso cuando no hay ninguna red."
-      }
-    }
-  ]
 }
 </script>
 </head>
@@ -217,8 +181,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,61 +80,18 @@
   "description": "RemoteMic से Android फ़ोन को Bluetooth स्पीकर का माइक बनाएँ। सेटअप, आवाज़ की देरी और फीडबैक कम करने के तरीके जानें।",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/hi/guides/phone-as-bluetooth-microphone.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "hi",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "ब्लूटूथ स्पीकर के लिए फ़ोन को माइक्रोफ़ोन कैसे इस्तेमाल करें?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "स्पीकर को Android ब्लूटूथ से जोड़ें, RemoteMic खोलें, आउटपुट Bluetooth चुनें और माइक पर टैप करें। आवाज़ स्पीकर से लाइव बजती है।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या यह JBL जैसी पार्टी स्पीकर पर चलता है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हाँ। RemoteMic उसी ब्लूटूथ डिवाइस का उपयोग करता है जिससे Android जुड़ा है — ब्रांड कोई भी हो।"
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "inLanguage": "hi",
-  "name": "ब्लूटूथ स्पीकर के लिए फ़ोन को माइक्रोफ़ोन कैसे इस्तेमाल करें",
-  "description": "RemoteMic से Android फ़ोन को Bluetooth स्पीकर का माइक बनाएँ। सेटअप, आवाज़ की देरी और फीडबैक कम करने के तरीके जानें।",
-  "step": [
-    {
-      "@type": "HowToStep",
-      "name": "पहले स्पीकर जोड़ें",
-      "text": "Android की ब्लूटूथ सेटिंग में वह स्पीकर, साउंडबार या हेडसेट कनेक्ट करें जिसका उपयोग करना है।"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "RemoteMic में ब्लूटूथ आउटपुट चुनें",
-      "text": "होम स्क्रीन पर Bluetooth प्लेबैक के लिए हेडफ़ोन वाला विकल्प चुनें, स्पीकर इस्तेमाल करते समय भी। जाँचें कि जुड़ा डिवाइस दिख रहा है।"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "माइक पर टैप करके बोलें",
-      "text": "स्पीकर की आवाज़ कम रखें। माइक पर टैप करें, माँगे जाने पर माइक की अनुमति दें और फ़ोन में बोलें। आवाज़ और गेन धीरे-धीरे बढ़ाएँ।"
-    }
-  ]
 }
 </script>
 </head>
@@ -209,8 +171,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

@@ -61,6 +61,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "スマホのマイク音声を Bluetooth スピーカーやヘッドセットへ出力",
     "Wi-Fi/LAN 経由でブラウザにライブ音声を配信",
@@ -71,79 +77,6 @@
     "共有セッションのパスワード保護に対応",
     "画面オフでも動作",
     "アカウント不要、ローカル配信"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "ja",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "スマホを Bluetooth スピーカー用のマイクとして使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。Bluetooth スピーカーまたはヘッドセットをペアリングし、RemoteMic で Bluetooth 出力を選ぶと、声がリアルタイムでスピーカーから再生されます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "RemoteMic にインターネット接続は必要ですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "いいえ。基本の配信はローカル Wi-Fi/LAN 上で動作します。聞き手は同じネットワーク上のブラウザでリンクを開くだけです。アカウントもクラウドへのアップロードも不要です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "同時に何人まで聞けますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "1台のスマホから、同じネットワーク上の多くのブラウザ視聴者へ同時に配信できます。共有したリンクを開くだけです。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wi-Fi がない場合はどうなりますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "RemoteMic はスマホをプライベートホットスポットにできます。聞き手は1つ目の QR コードでネットワークに参加し、2つ目で配信を開きます。ルーター不要で完全オフライン。ツアーガイドや屋外グループに最適です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "グループ全員が自分のイヤホンで聞けますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。リンクを共有するか、あなたのホットスポットに参加してもらえば、各自が自分のスマホとイヤホンで聞けます。オープンスピーカーではなく個人のイヤホンで聞くため、ハウリングを防ぎ、全員にクリアに届きます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ラウドスピーカーやポータブル PA と一緒に使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。Bluetooth スピーカーをペアリングするか、ポータブル PA に送れば、RemoteMic が部屋用のハンドマイクになります。通常の PA と同じく、スピーカーはスマホから少し離し、適切な音量で使ってください。マイクのすぐ横にスピーカーを置くとハウリングすることがあります。手放しでハウリングを避けたい場合は、聞き手に自分のイヤホンで聞いてもらう方法がおすすめです。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "RemoteMic は無料ですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。RemoteMic は余裕のある毎日のキャプチャ枠つきで無料で使えます。Pro にすると時間制限がなくなり、ゲイン範囲が完全に使え、パスワード保護も追加されます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "画面をオフにしても動作しますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。フォアグラウンドサービスにより、画面オフ中もマイクのキャプチャと配信を安定して継続します。"
-      }
-    }
   ]
 }
 </script>
@@ -353,8 +286,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

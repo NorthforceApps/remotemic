@@ -61,6 +61,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "फ़ोन microphone से Bluetooth speaker या headset तक",
     "Wi‑Fi/LAN पर किसी भी browser में live audio streaming",
@@ -71,79 +77,6 @@
     "Shared sessions के लिए optional password protection",
     "Screen off होने पर भी काम करता है",
     "कोई account नहीं, local streaming"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "hi",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "क्या मैं अपने फ़ोन को Bluetooth speaker के लिए microphone की तरह use कर सकता हूं?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हां। अपना Bluetooth speaker या headset pair करें, RemoteMic में Bluetooth output चुनें, और आपकी आवाज़ real time में speaker से चलेगी।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या RemoteMic को internet connection चाहिए?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "नहीं। Core streaming आपके local Wi‑Fi/LAN पर चलती है। Listeners उसी network पर browser में link खोलते हैं — कोई account नहीं और कोई cloud upload नहीं।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "एक साथ कितने लोग सुन सकते हैं?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "एक फ़ोन उसी network पर कई browser listeners को एक साथ stream कर सकता है। वे बस आपका shared link खोलते हैं।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "अगर Wi‑Fi नहीं है तो?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "RemoteMic आपके फ़ोन को private hotspot बना सकता है। Listeners एक QR code scan करके network join करते हैं और दूसरा scan करके stream खोलते हैं — कोई router नहीं, पूरी तरह offline। Tour guides और outdoor groups के लिए ideal।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या पूरा group अपने headphones पर सुन सकता है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हां। Link share करें या अपना hotspot join कराएं, और हर कोई अपने फ़ोन व headphones पर सुनता है। क्योंकि लोग open speaker के बजाय personal earbuds पर सुनते हैं, feedback squeal नहीं होता — हर listener के लिए clear sound।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या मैं इसे loudspeaker या portable PA के साथ use कर सकता हूं?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हां। Bluetooth speaker pair करें या portable PA में feed करें, और RemoteMic room के लिए handheld mic बन जाता है। Speaker को फ़ोन से एक-दो कदम दूर और sensible volume पर रखें — किसी भी PA की तरह, mic के बिल्कुल पास रखा speaker ring कर सकता है। Hands-off, feedback-free setup के लिए listeners अपने headphones use करें।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या RemoteMic free है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हां, RemoteMic generous daily capture allowance के साथ free है। Pro time limit हटाता है, full gain range unlock करता है, और password protection जोड़ता है।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या screen off होने पर भी यह काम करता है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हां। Foreground service microphone capture और streaming को screen off रहते हुए भी reliably चलाए रखती है।"
-      }
-    }
   ]
 }
 </script>
@@ -353,8 +286,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

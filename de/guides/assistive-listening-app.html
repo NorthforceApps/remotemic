@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,51 +80,18 @@
   "description": "RemoteMic überträgt die Stimme der sprechenden Person über WLAN direkt auf das Handy, die Ohrhörer oder die Bluetooth-Hörgeräte einer schwerhörigen Person. Eine kostenlose Hörhilfe-App und Alternative zur Hörschleife — ohne spezielle Empfänger.",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/de/guides/assistive-listening-app.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "de",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Ist das ein echtes Hörhilfsmittel?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Es erfüllt dieselbe Aufgabe — eine klare Stimme direkt zur zuhörenden Person zu bringen — mit Handy und Ohrhörern statt speziellen Empfängern. Es ist kein Medizinprodukt und ersetzt kein angepasstes Hörgerät."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kann es Bluetooth-Hörgeräte versorgen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja. Wenn sich die Hörgeräte oder Ohrhörer als Bluetooth-Ausgabe mit dem Handy verbinden, wird der Ton von RemoteMic direkt darüber wiedergegeben."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Funktioniert es in einem Meeting oder Vortrag?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja — das ist eine der wichtigsten Anwendungen. Lege das Handy nahe bei der sprechenden Person ab; jede zuhörende Person öffnet den Link auf dem eigenen Handy und hört den Vortrag direkt, über den Raumlärm hinweg."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Müssen Zuhörende die App installieren?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nein. Zuhörende öffnen einfach einen Link in einem beliebigen Browser im selben WLAN. Nur das Handy der sprechenden Person nutzt RemoteMic."
-      }
-    }
-  ]
 }
 </script>
 </head>
@@ -203,8 +175,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

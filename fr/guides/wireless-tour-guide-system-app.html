@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,59 +80,18 @@
   "description": "Guidez une visite sans aucun matériel : RemoteMic diffuse votre voix vers le téléphone de chaque participant via le Wi-Fi ou son propre point d'accès. Une application de système audio pour guides, gratuite — sans récepteurs ni émetteurs.",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/fr/guides/wireless-tour-guide-system-app.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "fr",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Ai-je besoin de récepteurs ou d'émetteurs pour la visite guidée ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. Chaque participant écoute sur son propre téléphone et ses écouteurs : aucun récepteur à acheter, louer, recharger ou désinfecter."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien de personnes peuvent écouter en même temps ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Des dizaines via un point d'accès de téléphone classique — la limite pratique est votre Wi-Fi ou point d'accès, pas l'application. Sur un réseau de site existant, cela monte bien plus haut."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Qu'en est-il de la portée ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Toute personne sur le même Wi-Fi peut écouter. Avec le point d'accès intégré, attendez-vous à une portée Wi-Fi normale — environ une salle ou un petit groupe en extérieur ; restez dans la zone de signal."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Y a-t-il un délai audio ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La latence est faible — moins d'une seconde sur un bon réseau local — ce qui convient parfaitement au commentaire. Ce n'est pas prévu pour une synchronisation labiale sur de la musique live."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Cela fonctionne-t-il sans internet ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. RemoteMic peut créer son propre point d'accès privé, pour que les participants rejoignent et écoutent sans aucune connexion internet ni données mobiles."
-      }
-    }
-  ]
 }
 </script>
 </head>
@@ -212,8 +176,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

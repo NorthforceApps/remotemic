@@ -61,6 +61,12 @@
     "price": "0",
     "priceCurrency": "USD"
   },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "featureList": [
     "ميكروفون الهاتف إلى سماعة أو جهاز Bluetooth",
     "بث صوت مباشر إلى أي متصفح عبر Wi-Fi/LAN",
@@ -71,79 +77,6 @@
     "حماية اختيارية بكلمة مرور للجلسات المشتركة",
     "يعمل والشاشة مغلقة",
     "بلا حساب، بث محلي"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "ar",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "هل يمكنني استخدام هاتفي كميكروفون لسماعة Bluetooth؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نعم. اقرن سماعة Bluetooth أو سماعة الرأس، اختر خرج Bluetooth في RemoteMic، وسيعمل صوتك عبر السماعة في الوقت الحقيقي."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل يحتاج RemoteMic إلى اتصال بالإنترنت؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "لا. يعمل البث الأساسي على شبكة Wi-Fi/LAN المحلية. يفتح المستمعون رابطا في متصفح على نفس الشبكة — بلا حساب وبلا رفع إلى السحابة."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "كم شخصا يمكنه الاستماع في الوقت نفسه؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "يمكن لهاتف واحد أن يبث إلى العديد من مستمعي المتصفح على نفس الشبكة في الوقت نفسه. عليهم فقط فتح الرابط الذي تشاركه."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ماذا لو لم توجد شبكة Wi-Fi؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "يمكن أن يحوّل RemoteMic هاتفك إلى نقطة اتصال خاصة. يمسح المستمعون رمز QR للانضمام إلى الشبكة ورمزا ثانيا لفتح البث — بلا راوتر، وبشكل كامل دون إنترنت. مثالي للمرشدين السياحيين والمجموعات الخارجية."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل يمكن لمجموعة كاملة الاستماع بسماعاتها الخاصة؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نعم. شارك الرابط أو اطلب منهم الانضمام إلى نقطة الاتصال الخاصة بك، وسيستمع الجميع على هواتفهم وسماعاتهم. وبما أن كل شخص يستخدم سماعات شخصية بدلا من سماعة مفتوحة، فلا يوجد صفير تغذية راجعة — صوت واضح لكل مستمع."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل يمكنني استخدامه مع مكبر صوت أو نظام PA محمول؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نعم. اقرن سماعة Bluetooth أو أوصل نظام PA محمولا، فيصبح RemoteMic ميكروفونا محمولا للغرفة. أبق السماعة على بعد خطوة أو خطوتين من الهاتف وبمستوى صوت معقول — مثل أي نظام PA، يمكن أن تصدر السماعة صفيرا إذا وضعت بجانب الميكروفون مباشرة. ولإعداد حر اليدين وخال من الصفير، اجعل المستمعين يستخدمون سماعاتهم الخاصة."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل RemoteMic مجاني؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نعم، RemoteMic مجاني مع حد يومي سخي لوقت الالتقاط. يزيل Pro حد الوقت، ويفتح نطاق الكسب الكامل، ويضيف حماية بكلمة مرور."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل يستمر في العمل والشاشة مغلقة؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نعم. تحافظ خدمة أمامية على التقاط الميكروفون والبث بشكل موثوق أثناء إغلاق الشاشة."
-      }
-    }
   ]
 }
 </script>
@@ -353,8 +286,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,36 +80,18 @@
   "description": "Turn your Android phone into a mic for a Bluetooth speaker with RemoteMic. Quick setup, a sound check and practical help if you cannot hear your voice.",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/guides/phone-as-bluetooth-microphone.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "inLanguage": "en",
-  "name": "How to use your phone as a microphone for a Bluetooth speaker",
-  "description": "Turn your Android phone into a mic for a Bluetooth speaker with RemoteMic. Quick setup, a sound check and practical help if you cannot hear your voice.",
-  "step": [
-    {
-      "@type": "HowToStep",
-      "name": "Pair the Bluetooth speaker",
-      "text": "In Android Bluetooth settings, connect the speaker, soundbar or headset you want to use."
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Switch RemoteMic to Bluetooth output",
-      "text": "On Home, choose Headphones for Bluetooth playback, even when the connected device is a speaker. Check that the connected device is shown."
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Tap the mic to go live",
-      "text": "Start with a low speaker volume. Tap the microphone, allow microphone access if asked, and speak into the phone. Adjust speaker volume and microphone gain gradually."
-    }
-  ]
 }
 </script>
 </head>
@@ -126,24 +113,34 @@
   <p class="guide-play"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.stream.remotemic&amp;referrer=utm_source%3Dremotemic_site%26utm_medium%3Dorganic%26utm_campaign%3Dguide_phone_as_bluetooth_microphone%26utm_content%3Den" rel="noopener"><img src="/remotemic/assets/badge-en.svg" alt="Get it on Google Play" width="186" height="55" loading="lazy"></a></p>
 <p class="lede">Turn your Android phone into a microphone for your connected Bluetooth speaker with RemoteMic. Pair the speaker, choose <em>Headphones</em> on Home and tap the mic. Use it for a spoken announcement, a small gathering or listening through headphones — without buying a separate microphone.</p>
 
+<figure class="guide-figure">
+  <img src="/remotemic/assets/slide-05-bluetooth.jpg" alt="RemoteMic routing voice from an Android phone to a connected Bluetooth speaker" width="800" height="450" loading="eager">
+  <figcaption>RemoteMic sends your phone's microphone straight to your paired Bluetooth speaker or headphones — no desktop software or extra cables needed.</figcaption>
+</figure>
+
 <h2>What you need</h2>
 <ul>
   <li>An Android phone (Android 11 or newer) with RemoteMic installed.</li>
-  <li>A Bluetooth speaker, soundbar or headset.</li>
+  <li>A Bluetooth speaker, soundbar or headset paired to the phone for media audio.</li>
 </ul>
 
 <h2>Step by step</h2>
 <ol>
-  <li><strong>Pair the speaker first.</strong> Open Android's Bluetooth settings and connect your speaker or headset as you normally would. RemoteMic uses whatever audio device Android is connected to.</li>
-  <li>On Home, choose Headphones for Bluetooth playback, even when the connected device is a speaker. Check that the connected device is shown.</li>
-  <li>Start with a low speaker volume. Tap the microphone, allow microphone access if asked, and speak into the phone. Adjust speaker volume and microphone gain gradually.</li>
+  <li><strong>Pair the speaker first.</strong> Open Android's Bluetooth settings and connect your speaker or headset as you normally would. RemoteMic uses whatever media audio device Android is currently connected to.</li>
+  <li><strong>Choose <em>Headphones</em> on Home.</strong> Even when your output device is a Bluetooth speaker or soundbar, select <em>Headphones</em> on RemoteMic's Home screen and confirm the connected device name is shown.</li>
+  <li><strong>Start at low volume.</strong> Tap the microphone button, allow microphone access if asked, and speak into the phone. Raise speaker volume and microphone gain gradually.</li>
 </ol>
 
+<figure class="guide-figure phone">
+  <img src="/remotemic/assets/ss-home.png" alt="RemoteMic Home screen showing output selection and microphone button" width="300" height="667" loading="lazy">
+  <figcaption>RemoteMic Home screen: select your output mode and tap the microphone button to start live voice monitoring.</figcaption>
+</figure>
+
 <h2>A quick sound check</h2>
-<p>Delay varies by phone and Bluetooth speaker. Say a few words and check the timing and volume on your setup. For browser listening, Wi-Fi or hotspot conditions also affect playback.</p>
+<p>Delay varies by phone and Bluetooth speaker because Bluetooth audio buffering differs across hardware and codecs. Say a few words first to check timing and volume on your setup. If you need listeners to hear from across a larger room without acoustic feedback, browser mode over Wi-Fi or a local hotspot lets each listener use headphones on their own phone.</p>
 
 <h2>Avoiding feedback</h2>
-<p>Keep the speaker away from the phone and start at a low volume. Raise the level gradually. If you hear ringing or a squeal, stop the mic or mute the speaker, then lower the volume and move them farther apart. For group listening, each listener can use headphones on their own device through the separate browser mode.</p>
+<p>Keep the speaker away from the phone and start at a low volume. Raise the level gradually. If you hear ringing or a squeal, stop the mic or mute the speaker, then lower the volume and move the phone farther from the speaker — or point the phone's bottom microphone away from the speaker cone.</p>
 
 <h2>Connected, but no sound?</h2>
 <ol>
@@ -155,6 +152,10 @@
 
 <h2>No Bluetooth speaker? Stream to a browser instead</h2>
 <p>RemoteMic can also stream to any browser on the same Wi-Fi, or create its own private hotspot when there's no network at all — so a whole group can listen on their own phones and headphones. See <a href="/remotemic/">how RemoteMic works</a> for the full picture.</p>
+
+<aside class="author-note">
+  <strong>Written and maintained by <a href="/">Northforce Apps</a></strong> (the developer of RemoteMic). Steps verified against RemoteMic v2.4 on Android. Questions or device-specific audio issues? Email <a href="mailto:northforceapps@protonmail.com">northforceapps@protonmail.com</a>.
+</aside>
 
   <section class="related">
     <h2>Related guides</h2>
@@ -180,8 +181,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>

@@ -65,7 +65,12 @@
   .doc .faq details p{margin-top:10px;color:var(--ink-soft)}
   .doc .related{margin-top:34px}
   .doc .related ul{list-style:none;margin-left:0}
-  .doc .related li{margin:8px 0}</style>
+  .doc .related li{margin:8px 0}
+  .doc .guide-figure{margin:24px auto;text-align:center}
+  .doc .guide-figure img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:16px;border:1px solid rgba(10,18,33,.1);box-shadow:0 12px 32px rgba(8,12,23,.12)}
+  .doc .guide-figure.phone img{width:min(280px,78vw);border-radius:24px}
+  .doc .guide-figure figcaption{margin:10px auto 0;max-width:56ch;font-size:.92rem;color:var(--stone);line-height:1.45}
+  .doc .author-note{margin-top:26px;padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid rgba(10,18,33,.08);font-size:.93rem;color:var(--ink-soft)}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,51 +80,18 @@
   "description": "RemoteMic बोलने वाले की आवाज़ को Wi-Fi के ज़रिए सीधे कम सुनने वाले व्यक्ति के अपने फ़ोन, ईयरबड्स या Bluetooth हियरिंग एड पर भेजता है। एक मुफ़्त हियरिंग असिस्ट ऐप और हियरिंग लूप का विकल्प — कोई विशेष रिसीवर नहीं।",
   "mainEntityOfPage": "https://northforceapps.com/remotemic/hi/guides/assistive-listening-app.html",
   "image": "https://northforceapps.com/remotemic/assets/feature_graphic.png",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
+  },
   "publisher": {
     "@type": "Organization",
-    "name": "Northforce Apps"
+    "@id": "https://northforceapps.com/#organization",
+    "name": "Northforce Apps",
+    "url": "https://northforceapps.com/"
   }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "hi",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "क्या यह सचमुच एक हियरिंग असिस्ट डिवाइस है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "यह वही काम करता है — साफ़ आवाज़ सीधे सुनने वाले तक पहुँचाना — समर्पित रिसीवर के बजाय फ़ोन और ईयरबड्स के साथ। यह कोई मेडिकल डिवाइस नहीं है और किसी फ़िट किए गए हियरिंग एड की जगह नहीं लेता।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या यह Bluetooth हियरिंग एड को फ़ीड कर सकता है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हाँ। अगर हियरिंग एड या ईयरबड्स फ़ोन से Bluetooth आउटपुट के रूप में जुड़ते हैं, तो RemoteMic का ऑडियो सीधे उनके ज़रिए बजता है।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या यह मीटिंग या लेक्चर में काम करता है?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "हाँ — यह एक मुख्य उपयोग है। फ़ोन को बोलने वाले के पास रखें; हर सुनने वाला अपने फ़ोन पर लिंक खोलता है और बात को कमरे के शोर के ऊपर सीधे सुनता है।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "क्या सुनने वालों को ऐप इंस्टॉल करना होगा?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "नहीं। सुनने वाले बस उसी Wi-Fi पर किसी भी ब्राउज़र में एक लिंक खोलते हैं। केवल बोलने वाले का फ़ोन RemoteMic चलाता है।"
-      }
-    }
-  ]
 }
 </script>
 </head>
@@ -203,8 +175,8 @@
     </nav>
   </div>
   <div class="wrap foot-more">
-    <span class="foot-more-label">More from Northforce Apps</span>
-    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a></nav>
+    <a class="foot-more-label" href="/">More from Northforce Apps</a>
+    <nav aria-label="Other Northforce Apps"><a href="https://northforceapps.com/cue-loop/">CueLoop</a><a href="https://northforceapps.com/gpslogger/">GPS Logger</a><a href="https://northforceapps.com/webcam/">WebCam</a><a href="https://northforceapps.com/camerasudoku/">Camera Sudoku</a></nav>
   </div>
 </footer>
 <script src="/remotemic/app.js"></script>
